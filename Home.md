@@ -2,11 +2,15 @@ Welcome to the sunrise wiki!
 
 # Hardware  
 ## Teensy  
-## APA-102
+https://www.pjrc.com/teensy/  
+## APA-102  
+https://www.adafruit.com/products/2239
 
 # Software  
 ## Power On/Off  
-## Mode Select  
+Fade on, off. Remember last setting?  
+## Mode Select 
+knob? keypad?   
 ### Candle Flicker  
 ### Sunrise Alarm  
 ### Medium White  
