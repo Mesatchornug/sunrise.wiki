@@ -31,17 +31,17 @@ diffuser
 * * 0% - 100%
 * * * set by knob/slider
 * * * exactly as easy as i expected:
-* * * * http://www.toptechboy.com/arduino/lesson-11-arduino-circuit-to-dim-led-with-potentiometer/
-* Startup
-* * on power-up
-* * * Setting 0001
-* * * at brightness per knob
-* * * alternate option:
-* * * * power on to button pressed
-* * * * press button for setting you’re on, to turn off?
-* * * * auto brightness to 25%, then rotary encoder per:
-* * * * * http://playground.arduino.cc/Main/RotaryEncoders
-* * * * * https://learn.adafruit.com/analog-feedback-servos/servos-as-input-devices
+* * * * http://www.toptechboy.com/arduino/lesson-11-arduino-circuit-to-dim-led-with-potentiometer/  
+* Startup  
+* * on power-up  
+* * * Setting 0001  
+* * * at brightness per knob  
+* * * alternate option:  
+* * * * power on to button pressed  
+* * * * press button for setting you’re on, to turn off?  
+* * * * auto brightness to 25%, then rotary encoder per:  
+* * * * * http://playground.arduino.cc/Main/RotaryEncoders  
+* * * * * https://learn.adafruit.com/analog-feedback-servos/servos-as-input-devices  
 
 * Color Temperature conversion
 * * http://www.tannerhelland.com/4435/convert-temperature-rgb-algorithm-code/
