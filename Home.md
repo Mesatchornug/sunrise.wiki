@@ -1,10 +1,10 @@
-Welcome to the sunrise wiki!
+Welcome to the sunrise wiki!  
 
 # Hardware  
 ## Teensy  
 https://www.pjrc.com/teensy/  
 ## APA-102  
-https://www.adafruit.com/products/2239  
+https://www.adafruit.com/products/2239    
 1+ 5V wall wart  
 Capacitor: 1000 μF, 6.3V or higher (across + and - of LED strip)  
 Resistor: 300-500 Ohm (on data)  
