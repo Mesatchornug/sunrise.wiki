@@ -103,11 +103,11 @@ regions of 6 LEDs
 1 LED at a time  
 violet?  
 ### Breathe  
-Setting 0011
-breathing?
-slow fade
-3000 K to 4150 K, and back
-across 2 seconds?
+Setting 0011  
+breathing?  
+slow fade  
+3000 K to 4150 K, and back  
+across 2 seconds?  
 
 
 
