@@ -14,10 +14,10 @@ Resistor: 300-500 Ohm (on data)
 ##Input  
 * 4+ buttons (15+ settings)  
 * 1 slider/potentiometer/other analog input device  
-* * knob with “off” setting?  
-* * servo?  
-* * linear actuator?  
-* * string pot?  
+  * knob with “off” setting?  
+  * servo?  
+  * linear actuator?  
+  * string pot?  
 ##frame  
 reflective surface  
 diffuser  
@@ -28,52 +28,52 @@ diffuser
 * debounce buttons
 * debounce knob/slider if needed (potentiometer?)
 * brightness
-* * 0% - 100%
-* * * set by knob/slider
-* * * exactly as easy as i expected:
-* * * * http://www.toptechboy.com/arduino/lesson-11-arduino-circuit-to-dim-led-with-potentiometer/  
+  * 0% - 100%
+    * set by knob/slider
+    * exactly as easy as i expected:
+      * http://www.toptechboy.com/arduino/lesson-11-arduino-circuit-to-dim-led-with-potentiometer/  
 * Startup  
-* * on power-up  
-* * * Setting 0001  
-* * * at brightness per knob  
-* * * alternate option:  
-* * * * power on to button pressed  
-* * * * press button for setting you’re on, to turn off?  
-* * * * auto brightness to 25%, then rotary encoder per:  
-* * * * * http://playground.arduino.cc/Main/RotaryEncoders  
-* * * * * https://learn.adafruit.com/analog-feedback-servos/servos-as-input-devices  
+  * on power-up  
+    * Setting 0001  
+    * at brightness per knob  
+    * alternate option:  
+      * power on to button pressed  
+      * press button for setting you’re on, to turn off?  
+      * auto brightness to 25%, then rotary encoder per:  
+        * http://playground.arduino.cc/Main/RotaryEncoders  
+        * https://learn.adafruit.com/analog-feedback-servos/servos-as-input-devices  
 
 * Color Temperature conversion
-* * http://www.tannerhelland.com/4435/convert-temperature-rgb-algorithm-code/
+  * http://www.tannerhelland.com/4435/convert-temperature-rgb-algorithm-code/
 * Crossfade
-* * http://www.arduino.cc/en/Tutorial/ColorCrossfader
+  * http://www.arduino.cc/en/Tutorial/ColorCrossfader
 
 
 ## Power On/Off  
 Fade on, off. Remember last setting?  
-## Mode Select 
+## Mode Select  
 knob? keypad?   
 ### Candle Flicker  
 * Setting 0100  
 * match flame - 1700 K  
 * candlelight/sunrise - 1850 K  
 * flicker   
-* * random locations  
-* * random brightnesses  
+  * random locations  
+  * random brightnesses  
 
 ### Sunrise Alarm  
 * Setting 1000  
-* * press to fade lights  
-* * * sunset to black over 15 seconds 
-* * at alarm time-dt  
-* * * slow fade  
-* * * * black  
-* * * * through 1850  
-* * * * to 5000  
-* * * dt=10 minutes  
+  * press to fade lights  
+    * sunset to black over 15 seconds 
+  * at alarm time-dt  
+    * slow fade  
+      * black  
+      * through 1850  
+      * to 5000  
+    * dt=10 minutes  
 * clock time? ideas:  
-* * http://lifehacker.com/build-an-internet-connected-alarm-clock-with-an-arduino-1622248126  
-* * http://www.instructables.com/id/Arduino-alarm-clock/  
+  * http://lifehacker.com/build-an-internet-connected-alarm-clock-with-an-arduino-1622248126  
+  * http://www.instructables.com/id/Arduino-alarm-clock/  
 
 ### Medium White  
 Setting 0010  
